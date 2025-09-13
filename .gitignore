@@ -1,61 +1,58 @@
-# Byte-compiled / optimized / DLL files
+# Python
 __pycache__/
 *.py[cod]
 *$py.class
-
-# C extensions
 *.so
-
-# Environment variables
-.env
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
 
 # Virtual environment
 venv/
+env/
 ENV/
 
-# Flask specific
+# Environment variables
+.env
+.env.local
+.env.production
+
+# Flask
 instance/
-*.log
+.webassets-cache
 
-# macOS
-.DS_Store
-
-# Windows
-Thumbs.db
-desktop.ini
-
-# Python packaging
-*.egg
-*.egg-info/
-dist/
-build/
-*.manifest
-*.spec
-
-# IDEs and editors
+# IDE
 .vscode/
 .idea/
-*.sublime-project
-*.sublime-workspace
-
-# Jupyter Notebook checkpoints
-.ipynb_checkpoints/
-
-# Pytest cache
-.pytest_cache/
-
-# Coverage reports
-htmlcov/
-.coverage
-*.cover
-*.py,cover
-
-# MyPy cache
-.mypy_cache/
-
-# Temporary files
-*.tmp
-*.temp
-*.bak
 *.swp
 *.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
+
+# Database
+*.db
+*.sqlite3
+
+# Temporary files
+temp/
+tmp/
